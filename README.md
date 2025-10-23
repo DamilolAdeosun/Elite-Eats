@@ -1,19 +1,19 @@
 <img width="1349" height="680" alt="Elite Eats Preview " src="https://github.com/user-attachments/assets/59534f2d-3c1c-4931-a0ad-54833f0412f7" />
 
-Workout and Fitness website
+1. Elite Eats Website
 
-Responsive Fitness Website.
+2. Responsive Fitness Website.
 
-Built With HTML, CSS, and JavaScript.
+3. Built With HTML, CSS, and JavaScript.
 
-Contains automatic slides.
+4. Contains automatic slides.
 
-Contains animations when scrolling.
+5. Contains animations when scrolling.
 
-Smooth scrolling in each section.
+6. Smooth scrolling in each section.
 
-Developed first with the Mobile First methodology, then for desktop.
+7. Developed first with the Mobile First methodology, then for desktop.
 
-Compatible with all mobile devices and with a beautiful and pleasant user interface.
+8. Compatible with all mobile devices and with a beautiful and pleasant user interface.
 
 Visit the website - https://workout-and-fitness.vercel.app/
