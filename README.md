@@ -16,4 +16,4 @@
 
 8. Compatible with all mobile devices and with a beautiful and pleasant user interface.
 
-Visit the website - https://workout-and-fitness.vercel.app/
+Visit the website - https://elite-eats.vercel.app/
