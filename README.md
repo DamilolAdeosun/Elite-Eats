@@ -2,7 +2,7 @@
 
 1. Elite Eats Website
 
-2. Responsive Fitness Website.
+2. Responsive Website.
 
 3. Built With HTML, CSS, and JavaScript.
 
